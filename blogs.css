@@ -726,6 +726,7 @@ footer form input[type="submit"]:hover {
 }
 .open-icon {
     position: relative;
+    display: none;
 }
 .open-icon .oi-current {
     position: relative;
@@ -1463,6 +1464,9 @@ footer form input[type="submit"]:hover {
     }
     .newslet-sec .nlswf-in .newsletter-in {
         padding: 0 40px;
+    }
+    .open-icon {
+        display: block;
     }
 }
 @media(max-width:991px){
