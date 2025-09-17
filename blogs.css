@@ -722,7 +722,7 @@ footer form input[type="submit"]:hover {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    cursor: pointer;
+    cursor: none;
 }
 .open-icon {
     position: relative;
@@ -1467,6 +1467,9 @@ footer form input[type="submit"]:hover {
     }
     .open-icon {
         display: block;
+    }
+    .bdpi-content .bdpic-top {
+        cursor: pointer;
     }
 }
 @media(max-width:991px){
